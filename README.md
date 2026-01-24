@@ -6,7 +6,7 @@
 ## 🚀 About Me
 
 <p align="center">
-  🔭 Working on <strong>College Finder</strong> & practical real–world apps<br>
+  🔭 Working on practical real–world apps<br>
   🌱 Learning <strong>Advanced Flutter, MERN Stack & System Design</strong><br>
   💬 Ask me about <strong>Flutter, Dart, React, Node.js, MongoDB</strong><br>
   📫 Email: <strong>talktome@skmcreativestudio.com</strong><br>

@@ -48,13 +48,12 @@
 
 ### 🔹 **Save Money App**
 🧾 A smart money-tracking app built with Flutter to manage income, expenses & goals.  
-🔗 **Live Preview:** https://profile.skmcreativestudio.com/projects/save-money
 
 ---
 
 ### 🔹 **College Finder**
 🎓 A platform to help students discover colleges based on preferences, cost & seat availability.  
-🔗 **Live Preview:** https://profile.skmcreativestudio.com/projects/college-finder
+
 
 ---
 

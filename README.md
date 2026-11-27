@@ -20,7 +20,7 @@
   <a href="https://linkedin.com/in/saksham777" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
   </a>
-  <a href="https://instagram.com/s_aksha_m7" target="_blank">
+  <a href="https://instagram.com/saksham39453" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" width="45"/>
   </a>
   <a href="https://www.behance.net/sakshampaudel7" target="_blank">
